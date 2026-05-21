@@ -1,0 +1,11 @@
+2026-05-21 19:06:16 - INFO - trading_bot - CLI invoked | symbol=BTCUSDT side=BUY type=LIMIT quantity=0.001 price=50000.0
+2026-05-21 19:06:16 - DEBUG - trading_bot - Symbol validated: BTCUSDT
+2026-05-21 19:06:16 - DEBUG - trading_bot - Side validated: BUY
+2026-05-21 19:06:16 - DEBUG - trading_bot - Order type validated: LIMIT
+2026-05-21 19:06:16 - DEBUG - trading_bot - Quantity validated: 0.001
+2026-05-21 19:06:16 - DEBUG - trading_bot - Price validated: 50000.0
+2026-05-21 19:06:16 - INFO - trading_bot - Initialising Binance Spot Testnet client...
+2026-05-21 19:06:17 - INFO - trading_bot - Binance Spot Testnet client initialised.
+2026-05-21 19:06:17 - INFO - trading_bot - Placing LIMIT order | Request: {"symbol": "BTCUSDT", "side": "BUY", "type": "LIMIT", "quantity": 0.001, "price": 50000.0, "timeInForce": "GTC"}
+2026-05-21 19:06:17 - INFO - trading_bot - LIMIT order placed successfully | Response: {"symbol": "BTCUSDT", "orderId": 5867982, "orderListId": -1, "clientOrderId": "1lIIpsLd5PR18gWoprzNbI", "transactTime": 1779370580662, "price": "50000.00000000", "origQty": "0.00100000", "executedQty": "0.00000000", "origQuoteOrderQty": "0.00000000", "cummulativeQuoteQty": "0.00000000", "status": "NEW", "timeInForce": "GTC", "type": "LIMIT", "side": "BUY", "workingTime": 1779370580662, "fills": [], "selfTradePreventionMode": "EXPIRE_MAKER"}
+2026-05-21 19:06:17 - INFO - trading_bot - Order workflow completed successfully for symbol=BTCUSDT

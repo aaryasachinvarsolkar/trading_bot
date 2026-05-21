@@ -1,0 +1,11 @@
+2026-05-21 19:06:03 - INFO - trading_bot - CLI invoked | symbol=BTCUSDT side=BUY type=MARKET quantity=0.001 price=None
+2026-05-21 19:06:03 - DEBUG - trading_bot - Symbol validated: BTCUSDT
+2026-05-21 19:06:03 - DEBUG - trading_bot - Side validated: BUY
+2026-05-21 19:06:03 - DEBUG - trading_bot - Order type validated: MARKET
+2026-05-21 19:06:03 - DEBUG - trading_bot - Quantity validated: 0.001
+2026-05-21 19:06:03 - DEBUG - trading_bot - Price not required for MARKET order — skipping price validation
+2026-05-21 19:06:03 - INFO - trading_bot - Initialising Binance Spot Testnet client...
+2026-05-21 19:06:04 - INFO - trading_bot - Binance Spot Testnet client initialised.
+2026-05-21 19:06:04 - INFO - trading_bot - Placing MARKET order | Request: {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": 0.001}
+2026-05-21 19:06:04 - INFO - trading_bot - MARKET order placed successfully | Response: {"symbol": "BTCUSDT", "orderId": 5867936, "orderListId": -1, "clientOrderId": "AhL46GIVHIrDCJjk5zb4UN", "transactTime": 1779370567816, "price": "0.00000000", "origQty": "0.00100000", "executedQty": "0.00100000", "origQuoteOrderQty": "0.00000000", "cummulativeQuoteQty": "77.18401000", "status": "FILLED", "timeInForce": "GTC", "type": "MARKET", "side": "BUY", "workingTime": 1779370567816, "fills": [{"price": "77184.01000000", "qty": "0.00100000", "commission": "0.00000000", "commissionAsset": "BTC", "tradeId": 1899003}], "selfTradePreventionMode": "EXPIRE_MAKER"}
+2026-05-21 19:06:04 - INFO - trading_bot - Order workflow completed successfully for symbol=BTCUSDT

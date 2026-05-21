@@ -1,0 +1,15 @@
+# ── Development / testing ─────────────────────────────────────────────────────
+pytest>=8.0.0               # Test runner
+pytest-cov>=5.0.0           # Coverage reporting
+
+# ── Core dependencies ─────────────────────────────────────────────────────────
+python-binance==1.0.19      # Binance REST & WebSocket API client
+python-dotenv==1.0.1        # Load environment variables from .env
+requests==2.31.0            # HTTP library (used internally by python-binance)
+
+# ── Indirect / pinned for reproducibility ─────────────────────────────────────
+certifi>=2024.2.2           # SSL certificates
+charset-normalizer>=3.3.0
+idna>=3.6
+urllib3>=2.2.0
+cryptography>=42.0.0        # Required for HMAC signing in python-binance
